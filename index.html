@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal CSS</title>
+
+    <style>
+
+        /* 1 Universal Selector */
+        *{
+            font-family: Arial;
+        }
+
+        /* 2 Element Selector */
+        h1{
+            color: blue;
+        }
+
+        /* 3 Class Selector */
+        .kotak{
+            background-color: lightblue;
+            padding: 10px;
+        }
+
+        /* 4 ID Selector */
+        #judul{
+            text-align: center;
+        }
+
+        /* 5 Group Selector */
+        h2,p{
+            color: green;
+        }
+
+        /* 6 Descendant Selector */
+        div p{
+            font-style: italic;
+        }
+
+        /* 7 Child Selector */
+        ul > li{
+            color: red;
+        }
+
+        /* 8 Hover Selector */
+        button:hover{
+            background-color: yellow;
+        }
+
+        /* 9 Attribute Selector */
+        input[type="text"]{
+            border: 2px solid black;
+        }
+
+        /* 10 Pseudo Element */
+        p::first-letter{
+            font-size: 30px;
+        }
+
+    </style>
+</head>
+<body>
+
+<h1 id="judul">Internal CSS</h1>
+
+<div class="kotak">
+    <p>Belajar CSS Internal</p>
+</div>
+
+<h2>Sub Judul</h2>
+
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+</ul>
+
+<input type="text" placeholder="Masukkan Nama">
+
+<br><br>
+
+<button>Klik Saya</button>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+/* 1 Universal */
+*{
+    margin: 10px;
+}
+
+/* 2 Element */
+h1{
+    color: purple;
+}
+
+/* 3 Class */
+.box{
+    background-color: lightgray;
+    padding: 15px;
+}
+
+/* 4 ID */
+#tes{
+    color: orange;
+}
+
+/* 5 Group */
+h2,p{
+    font-family: Verdana;
+}
+
+/* 6 Descendant */
+div p{
+    color: blue;
+}
+
+/* 7 Child */
+ol > li{
+    color: brown;
+}
+
+/* 8 Hover */
+a:hover{
+    color: red;
+}
+
+/* 9 Attribute */
+input[type="password"]{
+    border: 3px solid green;
+}
+
+/* 10 Pseudo Element */
+p::after{
+    content: " ✔";
+}
